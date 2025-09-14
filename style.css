@@ -1,0 +1,46 @@
+
+:root{
+  --bg:#87b8ff; --ink:#07234a; --panel:#cfe2ff; --card:#ffffff; --shadow: rgba(0,0,0,.16);
+  --red:#ce1126; --blue:#0066b3; --gold:#f9c20c;
+}
+
+html{font-size:18pt;}
+@media (max-width:640px){ html{font-size:16pt;} }
+
+body{ margin:0; background:var(--bg); color:var(--ink);
+  font-family: "Press Start 2P", ui-monospace, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+
+.wrap{ max-width:960px; margin:0 auto; padding:1rem; }
+
+.panel{ display:none; } .panel.active{ display:block; }
+
+.splash-card{ background:var(--panel); border-radius:16px; padding:1rem; box-shadow:0 12px 28px var(--shadow); }
+.center{ text-align:center; }
+.title{ font-size:2rem; margin:.4rem 0; text-shadow:2px 2px #0003; }
+
+.card{ background:var(--card); border-radius:14px; padding:1rem; box-shadow:0 12px 28px var(--shadow); }
+
+.btn{ background:var(--blue); color:#fff; border:none; padding:.5rem .8rem; border-radius:10px;
+  font-weight:800; cursor:pointer; box-shadow:0 6px 0 #044a82; }
+.btn:active{ transform:translateY(2px); box-shadow:0 4px 0 #044a82; }
+.btn.outline{ background:transparent; color:var(--blue); border:3px solid var(--blue); box-shadow:none; }
+.buttons{ display:flex; gap:.6rem; flex-wrap:wrap; align-items:center; }
+
+.diffs{ display:flex; gap:.4rem; align-items:center; margin:.4rem 0 .8rem; flex-wrap:wrap; }
+.label{ font-size:.8rem; opacity:.9; margin-right:.25rem; }
+.diff.selected{ filter:brightness(1.15); outline:3px solid #fff; }
+
+canvas{ width:100%; height:auto; border-radius:12px; box-shadow:0 10px 24px var(--shadow);
+  image-rendering: pixelated; image-rendering: crisp-edges; }
+
+.hide{ display:none; }
+
+.hud{ display:flex; justify-content:space-between; align-items:center; margin-top:.5rem; }
+.flags{ display:flex; gap:.25rem; }
+.flag{ width:28px; height:18px; border:2px solid #0004; image-rendering:pixelated; }
+.score{ font-weight:900; }
+.overlay{ position:relative; margin-top:.5rem; }
+.overlay .card{ text-align:center; }
+
+.keys{ list-style:none; padding-left:0; display:grid; gap:.35rem; }
+.key{ display:inline-block; min-width:1.6rem; text-align:center; padding:.05rem .25rem; border:2px solid #0005; border-radius:6px; background:#fff; font-weight:900; }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazing Arun</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <!-- Splash -->
+    <section id="splash" class="panel active">
+      <div class="splash-card">
+        <canvas id="splashCanvas" width="320" height="180"></canvas>
+        <div class="center">
+          <h1 class="title">Amazing Arun</h1>
+          <button id="btn-enter" class="btn">Enter</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Home/Game -->
+    <section id="home" class="panel">
+      <div class="menu card">
+        <h2>Amazing Arun</h2>
+        <p>Retro scooter run. Two lanes. Jump, dodge, punch hoodlums.</p>
+        <div class="diffs">
+          <span class="label">Difficulty:</span>
+          <button class="btn diff selected" data-diff="EASY">EASY</button>
+          <button class="btn diff" data-diff="NORMAL">NORMAL</button>
+          <button class="btn diff" data-diff="HARD">HARD</button>
+        </div>
+        <div class="buttons">
+          <button id="btn-start" class="btn">Start</button>
+          <button id="btn-instructions" class="btn outline">Instructions</button>
+        </div>
+      </div>
+
+      <canvas id="gameCanvas" width="320" height="180" class="hide"></canvas>
+      <div id="hud" class="hud hide">
+        <div id="flags" class="flags"></div>
+        <div id="score" class="score">0</div>
+      </div>
+
+      <div id="gameOver" class="overlay hide">
+        <div class="card center">
+          <h3>Game Over</h3>
+          <p>Score: <strong id="finalScore">0</strong></p>
+          <div class="buttons">
+            <button id="btn-restart" class="btn">Restart</button>
+            <button id="btn-exit" class="btn outline">Exit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instructions -->
+    <section id="instructions" class="panel">
+      <div class="card">
+        <h2>Instructions</h2>
+        <p>Ride Arun’s scooter left-to-right across a scrolling 8-bit sidewalk. Switch lanes for depth, jump hazards, and fend off young hoodlums.</p>
+        <h3>Controls</h3>
+        <ul class="keys">
+          <li><span class="key">↑</span> move up a lane (toward distance)</li>
+          <li><span class="key">↓</span> move down a lane (toward foreground)</li>
+          <li><span class="key">←</span> brake / slow down</li>
+          <li><span class="key">→</span> faster</li>
+          <li><span class="key">Z</span> bunny hop (manual jump)</li>
+          <li><span class="key">X</span> punch / defeat hoodlum (close, same lane)</li>
+          <li><span class="key">C</span> loop-de-loop (big ring while airborne)</li>
+          <li><span class="key">V</span> ramp trick bonus (press while airborne from a wooden plank)</li>
+        </ul>
+        <div class="buttons">
+          <button id="btn-back" class="btn">Back</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
